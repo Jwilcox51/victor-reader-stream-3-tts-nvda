@@ -6,8 +6,8 @@ import globalPluginHandler
 
 ADDON_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VOICES = {
-    "female": ("Stream 3 female Acapela voice", os.path.join(ADDON_DIR, "samples", "female.mp3")),
-    "male": ("Stream 3 male Acapela voice", os.path.join(ADDON_DIR, "samples", "male.mp3")),
+    "female": ("Sharona", os.path.join(ADDON_DIR, "samples", "sharona.mp3")),
+    "male": ("Will", os.path.join(ADDON_DIR, "samples", "will.mp3")),
     "espeak": ("Stream 3 eSpeak NG voice", os.path.join(ADDON_DIR, "samples", "espeak.mp3")),
 }
 _alias = "victorReaderStream3TTS"
