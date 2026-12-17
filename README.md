@@ -2,19 +2,19 @@
 
 Version 0.2.0, by Johnathon Wilcox.
 
-Prototype NVDA add-on inspired by the third-generation Victor Reader Stream,
-which arrived loaded with Heather and Ryan voices. Only the device voice
-itself will be included, not reviewers.
+Prototype NVDA add-on inspired by the third-generation Victor Reader Stream.
+Only the device voice itself will be included, not reviewers.
 
 ## Commands
 
-- **NVDA+Alt+H** — Heather
-- **NVDA+Alt+Y** — Ryan
-- **NVDA+Alt+N** — Sharon
-- **NVDA+Alt+D** — Stream 2 demonstration voice (name not confirmed in video)
+- **NVDA+Alt+F** — Sharona
+- **NVDA+Alt+M** — Will
+- **NVDA+Alt+E** — eSpeak NG voice
 - **NVDA+Alt+0** — stop
 
-Sharon sample added from Johnathon's video; Heather and Ryan samples pending. This is not a full synthesizer yet.
+Sharona and Will were named from Johnathon's Stream 3 unboxing video
+(Sharona content voice about 22:48, Will system voice about 43:42).
+Samples are still pending extraction. This is not a full synthesizer yet.
 Goal: NVDA synthesizer driver selectable with Ctrl+Insert+S, each voice
 separate, device voice only even if some words are missing.
 
